@@ -28,6 +28,8 @@
 
 > 大江东去，唯我修行
 
+[我的价值与使命](https://github.com/ca3w/05-rule/blob/main/root/yearcost20251231.md#我的价值与使命)
+
 vx: ca3wBEST qq: 83523518
 
 ![](./root/static/mail-github.jpg)
